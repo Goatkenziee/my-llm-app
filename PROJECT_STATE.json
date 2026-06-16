@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-06-16T01:55:40.614Z",
+  "framework": "Next.js",
+  "dbModels": [],
+  "apiRoutes": [],
+  "pages": [
+    "app/page.tsx"
+  ],
+  "components": [
+    "app/layout.tsx"
+  ],
+  "dependencies": [
+    "@types/node",
+    "@types/react",
+    "@types/react-dom",
+    "autoprefixer",
+    "eslint",
+    "eslint-config-next",
+    "next",
+    "postcss",
+    "react",
+    "react-dom",
+    "tailwindcss",
+    "typescript"
+  ],
+  "fileCount": 7
+}
